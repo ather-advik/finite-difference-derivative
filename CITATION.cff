@@ -1,0 +1,8 @@
+cff-version: 1.2.0
+title: "28-finite-difference-derivative"
+type: software
+version: 0.1.0
+date-released: 2026-12-25
+license: MIT
+message: "Experimental software. Review attribution and authorship before formal citation."
+abstract: "Estimate a centered derivative and its truncation behavior for a supplied function."
