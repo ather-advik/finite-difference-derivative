@@ -2,7 +2,7 @@
 
 Estimate a centered derivative and its truncation behavior for a supplied function.
 
-Category: Mathematics. Experimental educational software; AI assistance was used.
+Category: Mathematics. 
 
 ## Run
 
