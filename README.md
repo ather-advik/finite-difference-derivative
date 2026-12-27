@@ -1,18 +1,26 @@
 # finite-difference-derivative
 
-Estimate a centered derivative and its truncation behavior for a supplied function.
+Estimate a first derivative with the centered finite-difference formula.
 
-Category: Mathematics. 
+## Python API
 
-## Run
+```python
+from finite_difference_derivative import solve
+estimate = solve(function, x, h)
+```
 
-`python -m unittest discover -s tests -v`
+`x` is the evaluation point and `h` is a positive step size. The estimate is `(f(x + h) - f(x - h)) / (2h)`.
 
-From the repository root in PowerShell, run:
+```python
+from finite_difference_derivative import solve
+print(solve(lambda x: x*x, 3, 0.01))  # approximately 6
+```
+
+The centered formula has truncation error that depends on `h`; extremely small steps can also amplify floating-point error.
+
+## Tests
 
 ```powershell
 $env:PYTHONPATH = "src"
 py -m unittest discover -s tests -v
 ```
-
-Import the project-specific `solve` function from the package named in its source folder. The test file contains the verified reference input and expected result.
